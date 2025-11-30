@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Loisir : Contactez-moi et Rejoignez la Communauté</title>
+    <meta name="description" content="Posez vos questions sur [Nom du Loisir] ou trouvez des liens vers des communautés de passionnés.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Échangeons sur [Nom de votre Loisir] !</h1>
+        <nav>
+            <ul id="menu">
+                <li><a href="PAGE1.html">Présentation</a></li>
+                <li><a href="PAGE2.html">Les Avantages</a></li>
+                <li><a href="PAGE3.html">Comment Démarrer ?</a></li>
+                <li><a href="PAGE4.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Posez-moi une Question !</h2>
+            <p>J'ai hâte de partager ma passion. Si vous avez des doutes, des questions ou si vous voulez simplement échanger, utilisez le formulaire ci-dessous :</p>
+            
+            
+            <form action="traitement_formulaire.php" method="POST">
+                
+                <label for="nom">Votre Nom :</label>
+                <input type="text" id="nom" name="nom" required>
+
+                <label for="email">Votre Email :</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="sujet">Sujet :</label>
+                <input type="text" id="sujet" name="sujet">
+
+                <label for="message">Votre Message / Question :</label>
+                <textarea id="message" name="message" rows="2" required></textarea>
+                
+                <button type="submit">Envoyer mon message</button>
+            </form>
+            <p>Contact : +228 99164397</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Projet Universitaire IAEC - Par M. OUYAYI pour le cours de HTML.</p>
+    </footer>
+</body>
+</html>
